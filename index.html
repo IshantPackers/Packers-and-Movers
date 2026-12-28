@@ -1,0 +1,983 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ishant Packers & Movers | Paithan's Trusted & Affordable Moving Partner</title>
+    <meta name="description" content="Affordable, safe, and reliable local & intercity packers and movers in Paithan, Chhatrapati Sambhajinagar. Get an instant moving cost estimate today.">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter & Noto Sans Devanagari for Marathi support -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'Noto Sans Devanagari', 'sans-serif'],
+                    },
+                    colors: {
+                        navy: {
+                            800: '#102A43',
+                            900: '#0B1D33',
+                            950: '#071321',
+                        },
+                        amberbrand: {
+                            400: '#FBBF24',
+                            500: '#F59E0B',
+                            600: '#D97706',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Subtle scroll reveal animation */
+        .reveal {
+            opacity: 0;
+            transform: translateY(24px);
+            transition: opacity 0.65s ease-out, transform 0.65s ease-out;
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        /* Smooth FAQ accordion */
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.35s ease-out, padding 0.35s ease-out;
+        }
+        .faq-item.open .faq-answer {
+            max-height: 300px;
+        }
+        .faq-item.open .faq-icon {
+            transform: rotate(180deg);
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased overflow-x-hidden">
+
+    <!-- Top Notification / Language Bar -->
+    <div class="bg-navy-950 text-slate-200 text-xs sm:text-sm py-2 px-4 border-b border-navy-800">
+        <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+            <div class="flex items-center gap-4">
+                <span class="flex items-center gap-1.5">
+                    <i class="fa-solid fa-location-dot text-amberbrand-400"></i>
+                    <span>Main Road, Paithan, Chhatrapati Sambhajinagar - 431107</span>
+                </span>
+                <span class="hidden md:flex items-center gap-1.5">
+                    <i class="fa-regular fa-clock text-amberbrand-400"></i>
+                    <span>7:00 AM – 9:00 PM Daily</span>
+                </span>
+            </div>
+            <!-- English / Marathi Toggle -->
+            <div class="flex items-center gap-2 ml-auto">
+                <span class="text-slate-400 hidden sm:inline">Language:</span>
+                <div class="inline-flex rounded-full bg-navy-800 p-0.5 border border-navy-700">
+                    <button id="lang-en" onclick="setLanguage('en')" class="px-3 py-1 rounded-full text-xs font-semibold transition-all bg-amberbrand-500 text-navy-950">
+                        EN
+                    </button>
+                    <button id="lang-mr" onclick="setLanguage('mr')" class="px-3 py-1 rounded-full text-xs font-semibold transition-all text-slate-300 hover:text-white">
+                        मराठी
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header / Navbar -->
+    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md shadow-sm border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Brand Logo -->
+                <a href="#" class="flex items-center gap-3 group">
+                    <div class="w-11 h-11 rounded-xl bg-navy-900 flex items-center justify-center shadow-md group-hover:bg-amberbrand-500 transition-colors">
+                        <i class="fa-solid fa-truck-fast text-amberbrand-400 group-hover:text-navy-950 text-xl transition-colors"></i>
+                    </div>
+                    <div class="leading-tight">
+                        <span class="block text-lg sm:text-xl font-extrabold text-navy-900 tracking-tight">
+                            Ishant <span class="text-amberbrand-600">Packers & Movers</span>
+                        </span>
+                        <span data-i18n="tagline" class="block text-[11px] sm:text-xs font-medium text-slate-500">
+                            Paithan's Trusted & Affordable Moving Partner
+                        </span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <nav class="hidden lg:flex items-center gap-7 text-sm font-semibold text-slate-700">
+                    <a href="#services" class="hover:text-amberbrand-600 transition-colors">Services</a>
+                    <a href="#calculator" class="hover:text-amberbrand-600 transition-colors">Cost Calculator</a>
+                    <a href="#pricing" class="hover:text-amberbrand-600 transition-colors">Pricing</a>
+                    <a href="#routes" class="hover:text-amberbrand-600 transition-colors">Routes</a>
+                    <a href="#contact" class="hover:text-amberbrand-600 transition-colors">Contact</a>
+                </nav>
+
+                <!-- Desktop CTAs -->
+                <div class="hidden sm:flex items-center gap-3">
+                    <a href="tel:+919373686414" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl border-2 border-navy-900 text-navy-900 text-sm font-bold hover:bg-navy-900 hover:text-white transition-all">
+                        <i class="fa-solid fa-phone-volume"></i>
+                        <span data-i18n="callNow">Call Now</span>
+                    </a>
+                    <a href="#quote-form-card" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-amberbrand-500 text-navy-950 text-sm font-bold shadow-md shadow-amberbrand-500/20 hover:bg-amberbrand-400 transition-all">
+                        <span data-i18n="getQuote">Get Free Quote</span>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" aria-label="Toggle Menu" class="lg:hidden p-2.5 rounded-xl text-navy-900 hover:bg-slate-100 transition-colors">
+                    <i class="fa-solid fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Navigation -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-slate-200 px-4 pt-2 pb-5 space-y-2 shadow-lg">
+            <a href="#services" class="mobile-nav-link block px-4 py-2.5 rounded-lg text-slate-700 font-semibold hover:bg-slate-100">Services</a>
+            <a href="#calculator" class="mobile-nav-link block px-4 py-2.5 rounded-lg text-slate-700 font-semibold hover:bg-slate-100">Cost Calculator</a>
+            <a href="#pricing" class="mobile-nav-link block px-4 py-2.5 rounded-lg text-slate-700 font-semibold hover:bg-slate-100">Pricing</a>
+            <a href="#routes" class="mobile-nav-link block px-4 py-2.5 rounded-lg text-slate-700 font-semibold hover:bg-slate-100">Routes</a>
+            <a href="#contact" class="mobile-nav-link block px-4 py-2.5 rounded-lg text-slate-700 font-semibold hover:bg-slate-100">Contact</a>
+            <div class="pt-2 flex flex-col gap-2">
+                <a href="tel:+919373686414" class="w-full text-center py-2.5 rounded-xl border-2 border-navy-900 text-navy-900 font-bold">
+                    <i class="fa-solid fa-phone mr-2"></i> Call: +91 93736 86414
+                </a>
+                <a href="#quote-form-card" class="mobile-nav-link w-full text-center py-2.5 rounded-xl bg-amberbrand-500 text-navy-950 font-bold">
+                    Get Free Quote
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative bg-navy-900 text-white overflow-hidden">
+        <!-- Subtle decorative background pattern -->
+        <div class="absolute inset-0 opacity-10 pointer-events-none">
+            <div class="absolute -top-24 -right-24 w-96 h-96 rounded-full bg-amberbrand-500 blur-3xl"></div>
+            <div class="absolute bottom-0 -left-24 w-80 h-80 rounded-full bg-blue-500 blur-3xl"></div>
+        </div>
+
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-20">
+            <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+                <!-- Left Content -->
+                <div class="lg:col-span-7 space-y-6">
+                    <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-navy-800 border border-amberbrand-500/40 text-amberbrand-400 text-xs sm:text-sm font-semibold">
+                        <i class="fa-solid fa-shield-halved"></i>
+                        <span>100% Safe & Local Service in Paithan City</span>
+                    </div>
+
+                    <h1 data-i18n="heroTitle" class="text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-tight tracking-tight">
+                        Safe, Affordable & Stress-Free Shifting from <span class="text-amberbrand-400">Paithan</span>
+                    </h1>
+
+                    <p data-i18n="heroSubtitle" class="text-slate-300 text-base sm:text-lg max-w-2xl leading-relaxed">
+                        Whether you are moving within Paithan or relocating to Chhatrapati Sambhajinagar, Pune, Mumbai, or Nashik — Ishant Packers & Movers delivers your household, office, and vehicle safely on time without hidden charges.
+                    </p>
+
+                    <!-- Trust Badges Grid -->
+                    <div class="grid grid-cols-2 gap-3 sm:gap-4 pt-2">
+                        <div class="flex items-center gap-3 bg-navy-800/80 border border-slate-700/60 p-3.5 rounded-xl">
+                            <div class="w-9 h-9 rounded-lg bg-amberbrand-500/20 text-amberbrand-400 flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-indian-rupee-sign"></i>
+                            </div>
+                            <span class="text-xs sm:text-sm font-semibold text-slate-100">No Hidden Charges</span>
+                        </div>
+                        <div class="flex items-center gap-3 bg-navy-800/80 border border-slate-700/60 p-3.5 rounded-xl">
+                            <div class="w-9 h-9 rounded-lg bg-amberbrand-500/20 text-amberbrand-400 flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-users-gear"></i>
+                            </div>
+                            <span class="text-xs sm:text-sm font-semibold text-slate-100">Trained Staff</span>
+                        </div>
+                        <div class="flex items-center gap-3 bg-navy-800/80 border border-slate-700/60 p-3.5 rounded-xl">
+                            <div class="w-9 h-9 rounded-lg bg-amberbrand-500/20 text-amberbrand-400 flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-box-open"></i>
+                            </div>
+                            <span class="text-xs sm:text-sm font-semibold text-slate-100">Safe Multi-Layer Packing</span>
+                        </div>
+                        <div class="flex items-center gap-3 bg-navy-800/80 border border-slate-700/60 p-3.5 rounded-xl">
+                            <div class="w-9 h-9 rounded-lg bg-amberbrand-500/20 text-amberbrand-400 flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-clock-rotate-left"></i>
+                            </div>
+                            <span class="text-xs sm:text-sm font-semibold text-slate-100">On-Time Delivery</span>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-wrap items-center gap-4 pt-2">
+                        <a href="#calculator" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-amberbrand-500 text-navy-950 font-bold text-sm sm:text-base shadow-lg hover:bg-amberbrand-400 transition-all">
+                            <i class="fa-solid fa-calculator"></i>
+                            <span data-i18n="calcCta">Calculate Moving Cost</span>
+                        </a>
+                        <a href="tel:+919373686414" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-white/10 text-white border border-white/20 font-bold text-sm sm:text-base hover:bg-white/20 transition-all">
+                            <i class="fa-solid fa-phone"></i>
+                            <span>+91 93736 86414</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right: Embedded Quick Quote Request Card -->
+                <div class="lg:col-span-5" id="quote-form-card">
+                    <div class="bg-white text-slate-800 rounded-2xl shadow-2xl p-6 sm:p-7 border border-slate-200">
+                        <div class="mb-5">
+                            <span class="inline-block px-3 py-1 rounded-full bg-amberbrand-100 text-amberbrand-700 text-xs font-bold mb-2">
+                                FAST RESPONSE • FREE ESTIMATE
+                            </span>
+                            <h2 data-i18n="quoteCardTitle" class="text-2xl font-extrabold text-navy-900">Get a Free Moving Quote</h2>
+                            <p class="text-sm text-slate-500 mt-1">Share your shifting details for an affordable price from Paithan.</p>
+                        </div>
+
+                        <form id="quoteForm" class="space-y-4">
+                            <div class="grid sm:grid-cols-2 gap-3.5">
+                                <div>
+                                    <label class="block text-xs font-bold text-slate-700 mb-1">Full Name *</label>
+                                    <input type="text" id="qName" required placeholder="e.g. Rajesh Patil" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:ring-2 focus:ring-amberbrand-500 focus:border-amberbrand-500 outline-none">
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-bold text-slate-700 mb-1">Mobile Number *</label>
+                                    <input type="tel" id="qPhone" required pattern="[0-9]{10}" placeholder="10-digit mobile" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:ring-2 focus:ring-amberbrand-500 focus:border-amberbrand-500 outline-none">
+                                </div>
+                            </div>
+
+                            <div class="grid sm:grid-cols-2 gap-3.5">
+                                <div>
+                                    <label class="block text-xs font-bold text-slate-700 mb-1">Pickup in Paithan *</label>
+                                    <input type="text" id="qPickup" required placeholder="Area / Main Road, Paithan" value="Paithan" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:ring-2 focus:ring-amberbrand-500 focus:border-amberbrand-500 outline-none">
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-bold text-slate-700 mb-1">Drop City *</label>
+                                    <input type="text" id="qDrop" required placeholder="e.g. Pune / Sambhajinagar" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:ring-2 focus:ring-amberbrand-500 focus:border-amberbrand-500 outline-none">
+                                </div>
+                            </div>
+
+                            <div class="grid sm:grid-cols-2 gap-3.5">
+                                <div>
+                                    <label class="block text-xs font-bold text-slate-700 mb-1">Home / Load Size *</label>
+                                    <select id="qSize" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm bg-white focus:ring-2 focus:ring-amberbrand-500 focus:border-amberbrand-500 outline-none">
+                                        <option value="1 RK / Few Items">1 RK / Few Items</option>
+                                        <option value="1 BHK" selected>1 BHK Home</option>
+                                        <option value="2 BHK">2 BHK Home</option>
+                                        <option value="3 BHK">3 BHK Home</option>
+                                        <option value="Office / Shop">Office / Shop</option>
+                                        <option value="Bike Only">Bike Transport Only</option>
+                                        <option value="Car Only">Car Transport Only</option>
+                                    </select>
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-bold text-slate-700 mb-1">Moving Date *</label>
+                                    <input type="date" id="qDate" required class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:ring-2 focus:ring-amberbrand-500 focus:border-amberbrand-500 outline-none">
+                                </div>
+                            </div>
+
+                            <!-- Hidden field if coming from cost estimator -->
+                            <div id="estimateBadge" class="hidden p-2.5 rounded-xl bg-blue-50 border border-blue-200 text-xs text-navy-900 font-semibold flex items-center justify-between">
+                                <span><i class="fa-solid fa-tag text-amberbrand-600 mr-1.5"></i> Attached Estimate: <span id="estimateBadgeText"></span></span>
+                                <button type="button" onclick="clearEstimateBadge()" class="text-slate-400 hover:text-red-500"><i class="fa-solid fa-xmark"></i></button>
+                            </div>
+
+                            <button type="submit" class="w-full py-3.5 rounded-xl bg-navy-900 text-white font-bold text-sm hover:bg-navy-800 shadow-lg transition-all flex items-center justify-center gap-2">
+                                <i class="fa-solid fa-paper-plane text-amberbrand-400"></i>
+                                <span data-i18n="submitQuote">Request Free Quote</span>
+                            </button>
+                        </form>
+
+                        <!-- Confirmation Box (replaces alert) -->
+                        <div id="quoteConfirmation" class="hidden mt-4 p-4 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-900 space-y-3">
+                            <div class="flex items-start gap-2.5">
+                                <i class="fa-solid fa-circle-check text-emerald-600 text-lg mt-0.5"></i>
+                                <div>
+                                    <p class="font-bold text-sm">Thank you! Quote request ready.</p>
+                                    <p class="text-xs text-emerald-700 mt-0.5">For the fastest reply from our Paithan office, send these details directly on WhatsApp.</p>
+                                </div>
+                            </div>
+                            <a id="whatsappQuoteLink" href="#" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 py-2.5 px-4 rounded-xl bg-emerald-600 text-white text-sm font-bold hover:bg-emerald-700 transition-colors">
+                                <i class="fa-brands fa-whatsapp text-lg"></i>
+                                Send Quote on WhatsApp
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-16 lg:py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-12 reveal">
+                <span class="text-amberbrand-600 font-bold text-sm uppercase tracking-wider">Our Services</span>
+                <h2 data-i18n="servicesHeading" class="text-3xl sm:text-4xl font-extrabold text-navy-900 mt-2">
+                    Complete Packing & Moving Solutions
+                </h2>
+                <p class="text-slate-600 mt-3 text-base">
+                    From single-room local shifting in Paithan to complete intercity relocations across Maharashtra, we handle everything with care.
+                </p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
+                <!-- Service 1 -->
+                <div class="reveal bg-slate-50 rounded-2xl p-6 border border-slate-200 hover:border-amberbrand-400 hover:shadow-lg transition-all group">
+                    <div class="w-12 h-12 rounded-xl bg-navy-900 text-amberbrand-400 flex items-center justify-center text-xl mb-5 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-house-chimney"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-navy-900 mb-2">Local Home Shifting</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Quick and affordable household shifting within Paithan city, Jaikwadi, Bidkin road, and nearby villages with trained local helpers.
+                    </p>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="reveal bg-slate-50 rounded-2xl p-6 border border-slate-200 hover:border-amberbrand-400 hover:shadow-lg transition-all group">
+                    <div class="w-12 h-12 rounded-xl bg-navy-900 text-amberbrand-400 flex items-center justify-center text-xl mb-5 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-route"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-navy-900 mb-2">Intercity Relocation</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Dedicated or shared container trucks for safe moves to Chhatrapati Sambhajinagar, Pune, Mumbai, Nashik, Jalna, and all over India.
+                    </p>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="reveal bg-slate-50 rounded-2xl p-6 border border-slate-200 hover:border-amberbrand-400 hover:shadow-lg transition-all group">
+                    <div class="w-12 h-12 rounded-xl bg-navy-900 text-amberbrand-400 flex items-center justify-center text-xl mb-5 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-building"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-navy-900 mb-2">Office & Shop Shifting</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Minimal downtime shifting for offices, clinics, and retail shops — careful packing for computers, furniture, files, and inventory.
+                    </p>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="reveal bg-slate-50 rounded-2xl p-6 border border-slate-200 hover:border-amberbrand-400 hover:shadow-lg transition-all group">
+                    <div class="w-12 h-12 rounded-xl bg-navy-900 text-amberbrand-400 flex items-center justify-center text-xl mb-5 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-motorcycle"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-navy-900 mb-2">Bike & Car Transportation</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Scratch-free two-wheeler and four-wheeler transport with foam & corrugated wrapping, proper wheel lashing, and door-to-door delivery.
+                    </p>
+                </div>
+
+                <!-- Service 5 -->
+                <div class="reveal bg-slate-50 rounded-2xl p-6 border border-slate-200 hover:border-amberbrand-400 hover:shadow-lg transition-all group">
+                    <div class="w-12 h-12 rounded-xl bg-navy-900 text-amberbrand-400 flex items-center justify-center text-xl mb-5 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-boxes-packing"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-navy-900 mb-2">Packing & Unpacking</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Multi-layer protection using bubble wrap, heavy-duty corrugated boxes, foam sheets, stretch film, and strong packing tape.
+                    </p>
+                </div>
+
+                <!-- Service 6 -->
+                <div class="reveal bg-slate-50 rounded-2xl p-6 border border-slate-200 hover:border-amberbrand-400 hover:shadow-lg transition-all group">
+                    <div class="w-12 h-12 rounded-xl bg-navy-900 text-amberbrand-400 flex items-center justify-center text-xl mb-5 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-dolly"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-navy-900 mb-2">Loading & Unloading</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Experienced crew to safely handle heavy wardrobes, refrigerators, washing machines, and fragile glass items up and down stairs.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Moving Cost Estimator -->
+    <section id="calculator" class="py-16 lg:py-24 bg-slate-100 border-y border-slate-200">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-10 reveal">
+                <span class="text-amberbrand-600 font-bold text-sm uppercase tracking-wider">Instant Estimate</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-navy-900 mt-2">
+                    Interactive Moving Cost Calculator
+                </h2>
+                <p class="text-slate-600 mt-2 text-sm sm:text-base">
+                    Select your route, home size, floor details, and packing quality to get an instant estimated price range in INR (₹).
+                </p>
+            </div>
+
+            <div class="reveal bg-white rounded-3xl shadow-xl border border-slate-200 overflow-hidden grid lg:grid-cols-12">
+                <!-- Inputs Column -->
+                <div class="lg:col-span-7 p-6 sm:p-8 space-y-5">
+                    <div>
+                        <label class="block text-sm font-bold text-navy-900 mb-1.5">1. Shifting Type / Route</label>
+                        <select id="estRoute" onchange="calculateEstimate()" class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-slate-50 text-sm font-medium focus:ring-2 focus:ring-amberbrand-500 outline-none">
+                            <option value="local">Within Paithan / Local Area</option>
+                            <option value="sambhajinagar">Paithan to Chhatrapati Sambhajinagar (~52 km)</option>
+                            <option value="pune">Paithan to Pune (~213 km)</option>
+                            <option value="long">Paithan to Mumbai / Nashik / Long Distance</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label class="block text-sm font-bold text-navy-900 mb-1.5">2. Home / Load Size</label>
+                        <select id="estSize" onchange="calculateEstimate()" class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-slate-50 text-sm font-medium focus:ring-2 focus:ring-amberbrand-500 outline-none">
+                            <option value="1rk">1 RK / Few Items</option>
+                            <option value="1bhk" selected>1 BHK Home</option>
+                            <option value="2bhk">2 BHK Home</option>
+                            <option value="3bhk">3 BHK Home</option>
+                            <option value="bike">Bike Only</option>
+                            <option value="car">Car Only</option>
+                        </select>
+                    </div>
+
+                    <div class="grid sm:grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-sm font-bold text-navy-900 mb-1.5">3. Floor / Lift Availability</label>
+                            <select id="estFloor" onchange="calculateEstimate()" class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-slate-50 text-sm font-medium focus:ring-2 focus:ring-amberbrand-500 outline-none">
+                                <option value="ground_lift">Ground Floor / Lift Available</option>
+                                <option value="stairs_low">1st – 2nd Floor (No Lift)</option>
+                                <option value="stairs_high">3rd Floor+ (No Lift)</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-bold text-navy-900 mb-1.5">4. Packing Quality</label>
+                            <select id="estPacking" onchange="calculateEstimate()" class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-slate-50 text-sm font-medium focus:ring-2 focus:ring-amberbrand-500 outline-none">
+                                <option value="standard">Standard Packing</option>
+                                <option value="premium">Premium Multi-Layer (Bubble + Foam)</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Result Column -->
+                <div class="lg:col-span-5 bg-navy-900 text-white p-6 sm:p-8 flex flex-col justify-between">
+                    <div>
+                        <span class="inline-block px-3 py-1 rounded-full bg-amberbrand-500/20 text-amberbrand-400 text-xs font-bold mb-4">
+                            ESTIMATED COST RANGE
+                        </span>
+                        <div class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight" id="estResult">
+                            ₹3,000 – ₹7,000
+                        </div>
+                        <p class="text-slate-300 text-xs mt-3 leading-relaxed">
+                            *This is an approximate estimate. Exact charges depend on inventory volume, packing material required, distance, and toll/parking if applicable.
+                        </p>
+
+                        <div class="mt-6 pt-5 border-t border-navy-800 space-y-2 text-xs text-slate-300">
+                            <div class="flex items-center gap-2">
+                                <i class="fa-solid fa-check text-amberbrand-400"></i>
+                                <span>Includes loading, transport & unloading</span>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <i class="fa-solid fa-check text-amberbrand-400"></i>
+                                <span>No hidden fees or last-minute surprises</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button onclick="bookEstimate()" class="mt-6 w-full py-3.5 rounded-xl bg-amberbrand-500 text-navy-950 font-bold text-sm hover:bg-amberbrand-400 transition-all shadow-lg flex items-center justify-center gap-2">
+                        <span>Book This Estimate</span>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Transparent Pricing Table -->
+    <section id="pricing" class="py-16 lg:py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-12 reveal">
+                <span class="text-amberbrand-600 font-bold text-sm uppercase tracking-wider">Transparent Pricing</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-navy-900 mt-2">
+                    Affordable Rate Chart (INR)
+                </h2>
+                <p class="text-slate-600 mt-2 text-sm sm:text-base">
+                    Honest, budget-friendly pricing built for families, students, and businesses in Paithan.
+                </p>
+            </div>
+
+            <div class="reveal overflow-x-auto rounded-2xl border border-slate-200 shadow-sm">
+                <table class="w-full text-left border-collapse min-w-[640px]">
+                    <thead>
+                        <tr class="bg-navy-900 text-white text-sm">
+                            <th class="py-4 px-6 font-bold">Move / Home Size</th>
+                            <th class="py-4 px-6 font-bold">Local (Within Paithan)</th>
+                            <th class="py-4 px-6 font-bold">Short Intercity (~50–100 km)</th>
+                            <th class="py-4 px-6 font-bold">Long Intercity (200+ km)</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-slate-200 text-sm">
+                        <tr class="hover:bg-slate-50 transition-colors">
+                            <td class="py-4 px-6 font-bold text-navy-900">1 RK / Few Items</td>
+                            <td class="py-4 px-6 text-slate-700 font-semibold">₹2,000 – ₹4,500</td>
+                            <td class="py-4 px-6 text-slate-700 font-semibold">₹4,500 – ₹8,000</td>
+                            <td class="py-4 px-6 text-slate-700 font-semibold">₹7,500 – ₹13,000</td>
+                        </tr>
+                        <tr class="hover:bg-slate-50 transition-colors bg-amberbrand-50/40">
+                            <td class="py-4 px-6 font-bold text-navy-900">1 BHK Home</td>
+                            <td class="py-4 px-6 text-amberbrand-700 font-bold">₹3,000 – ₹7,000</td>
+                            <td class="py-4 px-6 text-slate-700 font-semibold">₹6,000 – ₹11,000</td>
+                            <td class="py-4 px-6 text-slate-700 font-semibold">₹10,000 – ₹18,000</td>
+                        </tr>
+                        <tr class="hover:bg-slate-50 transition-colors">
+                            <td class="py-4 px-6 font-bold text-navy-900">2 BHK Home</td>
+                            <td class="py-4 px-6 text-amberbrand-700 font-bold">₹5,000 – ₹11,000</td>
+                            <td class="py-4 px-6 text-slate-700 font-semibold">₹9,000 – ₹16,000</td>
+                            <td class="py-4 px-6 text-slate-700 font-semibold">₹15,000 – ₹26,000</td>
+                        </tr>
+                        <tr class="hover:bg-slate-50 transition-colors bg-amberbrand-50/40">
+                            <td class="py-4 px-6 font-bold text-navy-900">3 BHK Home</td>
+                            <td class="py-4 px-6 text-amberbrand-700 font-bold">₹8,000 – ₹16,000</td>
+                            <td class="py-4 px-6 text-slate-700 font-semibold">₹13,000 – ₹23,000</td>
+                            <td class="py-4 px-6 text-slate-700 font-semibold">₹22,000 – ₹36,000</td>
+                        </tr>
+                        <tr class="hover:bg-slate-50 transition-colors">
+                            <td class="py-4 px-6 font-bold text-navy-900">Bike Transport</td>
+                            <td class="py-4 px-6 text-slate-700 font-semibold">₹800 – ₹1,500</td>
+                            <td class="py-4 px-6 text-slate-700 font-semibold">₹1,800 – ₹3,200</td>
+                            <td class="py-4 px-6 text-slate-700 font-semibold">₹3,000 – ₹6,000</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-xs text-slate-500 mt-4 text-center">
+                <strong>Note:</strong> Final quotes depend on exact inventory list, distance, floor/lift availability, and packing material requirements. Call us for a free survey & confirmed price.
+            </p>
+        </div>
+    </section>
+
+    <!-- Popular Routes from Paithan -->
+    <section id="routes" class="py-16 lg:py-24 bg-slate-50 border-t border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-12 reveal">
+                <span class="text-amberbrand-600 font-bold text-sm uppercase tracking-wider">Where We Move</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-navy-900 mt-2">
+                    Popular Routes from Paithan
+                </h2>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+                <div class="reveal bg-white p-5 rounded-2xl border border-slate-200 flex items-center justify-between hover:border-amberbrand-400 transition-colors shadow-sm">
+                    <div>
+                        <h3 class="font-bold text-navy-900 text-base">Paithan ↔ Chhatrapati Sambhajinagar</h3>
+                        <p class="text-xs text-slate-500 mt-1">Approx. 52 km • Same-day delivery</p>
+                    </div>
+                    <i class="fa-solid fa-truck text-amberbrand-500 text-xl"></i>
+                </div>
+                <div class="reveal bg-white p-5 rounded-2xl border border-slate-200 flex items-center justify-between hover:border-amberbrand-400 transition-colors shadow-sm">
+                    <div>
+                        <h3 class="font-bold text-navy-900 text-base">Paithan ↔ Pune</h3>
+                        <p class="text-xs text-slate-500 mt-1">Approx. 213 km • Door-to-door service</p>
+                    </div>
+                    <i class="fa-solid fa-truck text-amberbrand-500 text-xl"></i>
+                </div>
+                <div class="reveal bg-white p-5 rounded-2xl border border-slate-200 flex items-center justify-between hover:border-amberbrand-400 transition-colors shadow-sm">
+                    <div>
+                        <h3 class="font-bold text-navy-900 text-base">Paithan ↔ Nashik</h3>
+                        <p class="text-xs text-slate-500 mt-1">Regular trips • Safe packing</p>
+                    </div>
+                    <i class="fa-solid fa-truck text-amberbrand-500 text-xl"></i>
+                </div>
+                <div class="reveal bg-white p-5 rounded-2xl border border-slate-200 flex items-center justify-between hover:border-amberbrand-400 transition-colors shadow-sm">
+                    <div>
+                        <h3 class="font-bold text-navy-900 text-base">Paithan ↔ Mumbai</h3>
+                        <p class="text-xs text-slate-500 mt-1">Full & shared truck options</p>
+                    </div>
+                    <i class="fa-solid fa-truck text-amberbrand-500 text-xl"></i>
+                </div>
+                <div class="reveal bg-white p-5 rounded-2xl border border-slate-200 flex items-center justify-between hover:border-amberbrand-400 transition-colors shadow-sm">
+                    <div>
+                        <h3 class="font-bold text-navy-900 text-base">Paithan ↔ Jalna</h3>
+                        <p class="text-xs text-slate-500 mt-1">Fast regional relocation</p>
+                    </div>
+                    <i class="fa-solid fa-truck text-amberbrand-500 text-xl"></i>
+                </div>
+                <div class="reveal bg-white p-5 rounded-2xl border border-slate-200 flex items-center justify-between hover:border-amberbrand-400 transition-colors shadow-sm">
+                    <div>
+                        <h3 class="font-bold text-navy-900 text-base">Paithan ↔ Gangapur</h3>
+                        <p class="text-xs text-slate-500 mt-1">Affordable local intercity</p>
+                    </div>
+                    <i class="fa-solid fa-truck text-amberbrand-500 text-xl"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4-Step Moving Process & Why Choose Us -->
+    <section class="py-16 lg:py-24 bg-navy-900 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-12 reveal">
+                <span class="text-amberbrand-400 font-bold text-sm uppercase tracking-wider">Simple & Hassle-Free</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold mt-2">Our 4-Step Moving Process</h2>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-16">
+                <div class="reveal bg-navy-800 border border-slate-700/70 rounded-2xl p-6 text-center">
+                    <div class="w-12 h-12 mx-auto rounded-full bg-amberbrand-500 text-navy-950 font-extrabold text-xl flex items-center justify-center mb-4">1</div>
+                    <h3 class="font-bold text-lg mb-1.5">Share Details</h3>
+                    <p class="text-slate-300 text-sm">Call us or fill the quick form with your pickup, drop location, and items.</p>
+                </div>
+                <div class="reveal bg-navy-800 border border-slate-700/70 rounded-2xl p-6 text-center">
+                    <div class="w-12 h-12 mx-auto rounded-full bg-amberbrand-500 text-navy-950 font-extrabold text-xl flex items-center justify-center mb-4">2</div>
+                    <h3 class="font-bold text-lg mb-1.5">Get Free Quote</h3>
+                    <p class="text-slate-300 text-sm">Receive a clear, all-inclusive price quote with zero hidden charges.</p>
+                </div>
+                <div class="reveal bg-navy-800 border border-slate-700/70 rounded-2xl p-6 text-center">
+                    <div class="w-12 h-12 mx-auto rounded-full bg-amberbrand-500 text-navy-950 font-extrabold text-xl flex items-center justify-center mb-4">3</div>
+                    <h3 class="font-bold text-lg mb-1.5">Safe Packing & Loading</h3>
+                    <p class="text-slate-300 text-sm">Our trained crew packs with bubble wrap, boxes & foam and loads carefully.</p>
+                </div>
+                <div class="reveal bg-navy-800 border border-slate-700/70 rounded-2xl p-6 text-center">
+                    <div class="w-12 h-12 mx-auto rounded-full bg-amberbrand-500 text-navy-950 font-extrabold text-xl flex items-center justify-center mb-4">4</div>
+                    <h3 class="font-bold text-lg mb-1.5">On-Time Delivery & Setup</h3>
+                    <p class="text-slate-300 text-sm">Safe unloading and placement at your new home or office on schedule.</p>
+                </div>
+            </div>
+
+            <!-- Why Choose Us -->
+            <div class="reveal bg-navy-800/70 border border-slate-700 rounded-3xl p-8 sm:p-10">
+                <div class="grid lg:grid-cols-12 gap-8 items-center">
+                    <div class="lg:col-span-5">
+                        <h3 class="text-2xl sm:text-3xl font-extrabold">Why Choose <span class="text-amberbrand-400">Ishant Packers & Movers</span>?</h3>
+                        <p class="text-slate-300 text-sm mt-3 leading-relaxed">
+                            Built for Paithan residents who deserve honest pricing, polite staff, and damage-free shifting without paying big-city inflated rates.
+                        </p>
+                    </div>
+                    <div class="lg:col-span-7 grid sm:grid-cols-2 gap-4">
+                        <div class="flex items-start gap-3">
+                            <i class="fa-solid fa-circle-check text-amberbrand-400 text-lg mt-0.5"></i>
+                            <div>
+                                <h4 class="font-bold text-sm">Affordable Local Paithan Rates</h4>
+                                <p class="text-slate-400 text-xs mt-0.5">Fair pricing designed for local budgets.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <i class="fa-solid fa-circle-check text-amberbrand-400 text-lg mt-0.5"></i>
+                            <div>
+                                <h4 class="font-bold text-sm">Transparent Billing</h4>
+                                <p class="text-slate-400 text-xs mt-0.5">Clear estimate upfront, zero surprise fees.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <i class="fa-solid fa-circle-check text-amberbrand-400 text-lg mt-0.5"></i>
+                            <div>
+                                <h4 class="font-bold text-sm">Multi-Layer Protective Packing</h4>
+                                <p class="text-slate-400 text-xs mt-0.5">Bubble wrap, foam, boxes & stretch film.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <i class="fa-solid fa-circle-check text-amberbrand-400 text-lg mt-0.5"></i>
+                            <div>
+                                <h4 class="font-bold text-sm">Verified Crew & Owner Support</h4>
+                                <p class="text-slate-400 text-xs mt-0.5">Direct contact with the owner throughout the move.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Accordion -->
+    <section class="py-16 lg:py-24 bg-white">
+        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-10 reveal">
+                <span class="text-amberbrand-600 font-bold text-sm uppercase tracking-wider">FAQs</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-navy-900 mt-2">Frequently Asked Questions</h2>
+            </div>
+
+            <div class="space-y-3 reveal">
+                <div class="faq-item border border-slate-200 rounded-2xl overflow-hidden">
+                    <button onclick="toggleFaq(this)" class="w-full px-6 py-4 text-left flex items-center justify-between font-bold text-navy-900 bg-slate-50 hover:bg-slate-100 transition-colors">
+                        <span>How many days in advance should I book?</span>
+                        <i class="fa-solid fa-chevron-down faq-icon text-amberbrand-600 transition-transform"></i>
+                    </button>
+                    <div class="faq-answer px-6 bg-white text-slate-600 text-sm">
+                        <p class="py-4">For local shifting within Paithan, booking 1–2 days in advance is usually enough. For intercity moves (like Pune or Mumbai) or month-end weekends, we recommend booking 3–5 days early to guarantee your preferred date.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item border border-slate-200 rounded-2xl overflow-hidden">
+                    <button onclick="toggleFaq(this)" class="w-full px-6 py-4 text-left flex items-center justify-between font-bold text-navy-900 bg-slate-50 hover:bg-slate-100 transition-colors">
+                        <span>Are packing materials included in the price?</span>
+                        <i class="fa-solid fa-chevron-down faq-icon text-amberbrand-600 transition-transform"></i>
+                    </button>
+                    <div class="faq-answer px-6 bg-white text-slate-600 text-sm">
+                        <p class="py-4">Yes! Our quotes clearly specify the packing material included — such as corrugated boxes, bubble wrap, foam sheets, and tape. You can choose between Standard or Premium Multi-Layer packing based on your needs.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item border border-slate-200 rounded-2xl overflow-hidden">
+                    <button onclick="toggleFaq(this)" class="w-full px-6 py-4 text-left flex items-center justify-between font-bold text-navy-900 bg-slate-50 hover:bg-slate-100 transition-colors">
+                        <span>Do you transport bikes and scooters safely?</span>
+                        <i class="fa-solid fa-chevron-down faq-icon text-amberbrand-600 transition-transform"></i>
+                    </button>
+                    <div class="faq-answer px-6 bg-white text-slate-600 text-sm">
+                        <p class="py-4">Absolutely. We wrap bikes with foam and corrugated sheets to prevent scratches, secure mirrors and indicators, and strap the vehicle properly inside our carrier for safe delivery.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item border border-slate-200 rounded-2xl overflow-hidden">
+                    <button onclick="toggleFaq(this)" class="w-full px-6 py-4 text-left flex items-center justify-between font-bold text-navy-900 bg-slate-50 hover:bg-slate-100 transition-colors">
+                        <span>What payment methods do you accept?</span>
+                        <i class="fa-solid fa-chevron-down faq-icon text-amberbrand-600 transition-transform"></i>
+                    </button>
+                    <div class="faq-answer px-6 bg-white text-slate-600 text-sm">
+                        <p class="py-4">We accept UPI (Google Pay, PhonePe, Paytm), Cash, and Bank Transfer (NEFT/IMPS). A small token amount confirms the booking, and the remaining balance is paid on delivery.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer / Contact -->
+    <footer id="contact" class="bg-navy-950 text-slate-300 pt-16 pb-24 sm:pb-12 border-t border-navy-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-navy-800">
+                <!-- Brand -->
+                <div class="space-y-4">
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-xl bg-amberbrand-500 text-navy-950 flex items-center justify-center">
+                            <i class="fa-solid fa-truck-fast text-lg"></i>
+                        </div>
+                        <span class="text-lg font-extrabold text-white">Ishant Packers & Movers</span>
+                    </div>
+                    <p class="text-sm text-slate-400 leading-relaxed">
+                        Paithan's trusted and affordable moving partner for local home shifting, intercity relocation, office moves, and vehicle transport.
+                    </p>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="text-white font-bold text-base mb-4">Quick Links</h4>
+                    <ul class="space-y-2.5 text-sm">
+                        <li><a href="#services" class="hover:text-amberbrand-400 transition-colors">Our Services</a></li>
+                        <li><a href="#calculator" class="hover:text-amberbrand-400 transition-colors">Cost Calculator</a></li>
+                        <li><a href="#pricing" class="hover:text-amberbrand-400 transition-colors">Pricing Chart</a></li>
+                        <li><a href="#routes" class="hover:text-amberbrand-400 transition-colors">Popular Routes</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="lg:col-span-2">
+                    <h4 class="text-white font-bold text-base mb-4">Contact Us</h4>
+                    <ul class="space-y-3 text-sm">
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-location-dot text-amberbrand-400 mt-1"></i>
+                            <span>Main Road, Paithan, Chhatrapati Sambhajinagar, Maharashtra - 431107</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fa-solid fa-phone text-amberbrand-400"></i>
+                            <a href="tel:+919373686414" class="hover:text-white font-semibold">+91 93736 86414</a>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fa-brands fa-whatsapp text-emerald-400"></i>
+                            <a href="https://wa.me/919373686414?text=Hello%20Ishant%20Packers%20%26%20Movers%2C%20I%20need%20a%20moving%20quote%20from%20Paithan." target="_blank" rel="noopener noreferrer" class="hover:text-white font-semibold">WhatsApp: +91 93736 86414</a>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fa-regular fa-clock text-amberbrand-400"></i>
+                            <span>Business Hours: 7:00 AM – 9:00 PM Daily</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="pt-6 text-center text-xs text-slate-500">
+                © 2026 Ishant Packers & Movers, Paithan. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp & Call Buttons -->
+    <div class="fixed bottom-5 right-5 z-50 flex flex-col gap-3">
+        <a href="https://wa.me/919373686414?text=Hello%20Ishant%20Packers%20%26%20Movers%2C%20I%20need%20a%20moving%20quote%20from%20Paithan." target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" class="w-14 h-14 rounded-full bg-emerald-500 text-white shadow-xl flex items-center justify-center text-2xl hover:bg-emerald-600 hover:scale-110 transition-all">
+            <i class="fa-brands fa-whatsapp"></i>
+        </a>
+        <a href="tel:+919373686414" aria-label="Call Now" class="w-14 h-14 rounded-full bg-amberbrand-500 text-navy-950 shadow-xl flex items-center justify-center text-xl hover:bg-amberbrand-400 hover:scale-110 transition-all">
+            <i class="fa-solid fa-phone-volume"></i>
+        </a>
+    </div>
+
+    <script>
+        // --- Configuration ---
+        const BUSINESS_PHONE = "919373686414"; // WhatsApp number with country code +91
+
+        // --- Language Toggle (English / Marathi) ---
+        const translations = {
+            en: {
+                tagline: "Paithan's Trusted & Affordable Moving Partner",
+                callNow: "Call Now",
+                getQuote: "Get Free Quote",
+                heroTitle: 'Safe, Affordable & Stress-Free Shifting from <span class="text-amberbrand-400">Paithan</span>',
+                heroSubtitle: "Whether you are moving within Paithan or relocating to Chhatrapati Sambhajinagar, Pune, Mumbai, or Nashik — Ishant Packers & Movers delivers your household, office, and vehicle safely on time without hidden charges.",
+                calcCta: "Calculate Moving Cost",
+                quoteCardTitle: "Get a Free Moving Quote",
+                submitQuote: "Request Free Quote",
+                servicesHeading: "Complete Packing & Moving Solutions"
+            },
+            mr: {
+                tagline: "पैठणमधील विश्वासार्ह आणि किफायतशीर पॅकर्स अँड मूव्हर्स",
+                callNow: "कॉल करा",
+                getQuote: "मोफत कोटेशन",
+                heroTitle: '<span class="text-amberbrand-400">पैठणमधून</span> सुरक्षित, किफायतशीर आणि तणावमुक्त शिफ्टिंग',
+                heroSubtitle: "पैठण शहरातील लोकल शिफ्टिंग असो किंवा छत्रपती संभाजीनगर, पुणे, मुंबई, नाशिक येथे जाणे असो — ईशांत पॅकर्स अँड मूव्हर्स तुमचे साहित्य सुरक्षित आणि वेळेवर पोहोचवते.",
+                calcCta: "खर्चाचा अंदाज घ्या",
+                quoteCardTitle: "मोफत कोटेशन मिळवा",
+                submitQuote: "कोटेशन पाठवा",
+                servicesHeading: "संपूर्ण पॅकिंग आणि मूव्हिंग सेवा"
+            }
+        };
+
+        function setLanguage(lang) {
+            document.querySelectorAll('[data-i18n]').forEach(el => {
+                const key = el.getAttribute('data-i18n');
+                if (translations[lang][key]) {
+                    el.innerHTML = translations[lang][key];
+                }
+            });
+
+            const btnEn = document.getElementById('lang-en');
+            const btnMr = document.getElementById('lang-mr');
+            if (lang === 'en') {
+                btnEn.className = "px-3 py-1 rounded-full text-xs font-semibold transition-all bg-amberbrand-500 text-navy-950";
+                btnMr.className = "px-3 py-1 rounded-full text-xs font-semibold transition-all text-slate-300 hover:text-white";
+            } else {
+                btnMr.className = "px-3 py-1 rounded-full text-xs font-semibold transition-all bg-amberbrand-500 text-navy-950";
+                btnEn.className = "px-3 py-1 rounded-full text-xs font-semibold transition-all text-slate-300 hover:text-white";
+            }
+        }
+
+        // --- Mobile Menu Toggle ---
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+        document.querySelectorAll('.mobile-nav-link').forEach(link => {
+            link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+        });
+
+        // --- Interactive Moving Cost Calculator ---
+        const basePrices = {
+            local: { '1rk': [2000, 4500], '1bhk': [3000, 7000], '2bhk': [5000, 11000], '3bhk': [8000, 16000], 'bike': [800, 1500], 'car': [2500, 4500] },
+            sambhajinagar: { '1rk': [4000, 7000], '1bhk': [5500, 9500], '2bhk': [8500, 14500], '3bhk': [12000, 20000], 'bike': [1500, 2800], 'car': [4500, 7500] },
+            pune: { '1rk': [7000, 11000], '1bhk': [9500, 16000], '2bhk': [14000, 23000], '3bhk': [20000, 32000], 'bike': [2800, 4800], 'car': [8000, 13000] },
+            long: { '1rk': [8500, 14000], '1bhk': [12000, 20000], '2bhk': [17000, 28000], '3bhk': [25000, 40000], 'bike': [3500, 6500], 'car': [10000, 17000] }
+        };
+
+        let currentEstimateText = "₹3,000 – ₹7,000";
+
+        function formatINR(num) {
+            return '₹' + Math.round(num / 100) * 100;
+        }
+
+        function calculateEstimate() {
+            const route = document.getElementById('estRoute').value;
+            const size = document.getElementById('estSize').value;
+            const floor = document.getElementById('estFloor').value;
+            const packing = document.getElementById('estPacking').value;
+
+            let [min, max] = basePrices[route][size];
+
+            // Floor adjustments
+            if (size !== 'bike' && size !== 'car') {
+                if (floor === 'stairs_low') { min += 500; max += 1000; }
+                if (floor === 'stairs_high') { min += 1200; max += 2200; }
+            }
+
+            // Packing quality adjustment
+            if (packing === 'premium') {
+                min = min * 1.15;
+                max = max * 1.20;
+            }
+
+            currentEstimateText = `${formatINR(min)} – ${formatINR(max)}`;
+            document.getElementById('estResult').textContent = currentEstimateText;
+        }
+
+        function bookEstimate() {
+            const routeSelect = document.getElementById('estRoute');
+            const sizeSelect = document.getElementById('estSize');
+            const routeMap = {
+                local: 'Within Paithan',
+                sambhajinagar: 'Chhatrapati Sambhajinagar',
+                pune: 'Pune',
+                long: 'Mumbai / Nashik'
+            };
+            const sizeMap = {
+                '1rk': '1 RK / Few Items',
+                '1bhk': '1 BHK',
+                '2bhk': '2 BHK',
+                '3bhk': '3 BHK',
+                'bike': 'Bike Only',
+                'car': 'Car Only'
+            };
+
+            document.getElementById('qDrop').value = routeMap[routeSelect.value];
+            document.getElementById('qSize').value = sizeMap[sizeSelect.value];
+            document.getElementById('estimateBadgeText').textContent = currentEstimateText;
+            document.getElementById('estimateBadge').classList.remove('hidden');
+
+            document.getElementById('quote-form-card').scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }
+
+        function clearEstimateBadge() {
+            document.getElementById('estimateBadge').classList.add('hidden');
+            document.getElementById('estimateBadgeText').textContent = '';
+        }
+
+        // --- Quote Form Submission & WhatsApp Link ---
+        document.getElementById('quoteForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const name = document.getElementById('qName').value.trim();
+            const phone = document.getElementById('qPhone').value.trim();
+            const pickup = document.getElementById('qPickup').value.trim();
+            const drop = document.getElementById('qDrop').value.trim();
+            const size = document.getElementById('qSize').value;
+            const date = document.getElementById('qDate').value;
+            const est = document.getElementById('estimateBadgeText').textContent;
+
+            let msg = `Hello Ishant Packers & Movers,%0A` +
+                      `I would like a moving quote:%0A` +
+                      `• Name: ${encodeURIComponent(name)}%0A` +
+                      `• Mobile: ${encodeURIComponent(phone)}%0A` +
+                      `• Pickup: ${encodeURIComponent(pickup)}%0A` +
+                      `• Drop City: ${encodeURIComponent(drop)}%0A` +
+                      `• Home/Load Size: ${encodeURIComponent(size)}%0A` +
+                      `• Moving Date: ${encodeURIComponent(date)}`;
+
+            if (est) {
+                msg += `%0A• Website Estimate: ${encodeURIComponent(est)}`;
+            }
+
+            const waUrl = `https://wa.me/${BUSINESS_PHONE}?text=${msg}`;
+            document.getElementById('whatsappQuoteLink').href = waUrl;
+            document.getElementById('quoteConfirmation').classList.remove('hidden');
+        });
+
+        // --- FAQ Accordion ---
+        function toggleFaq(button) {
+            const item = button.closest('.faq-item');
+            const isOpen = item.classList.contains('open');
+            document.querySelectorAll('.faq-item').forEach(el => el.classList.remove('open'));
+            if (!isOpen) item.classList.add('open');
+        }
+
+        // --- Scroll Reveal Animation ---
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        }, { threshold: 0.12 });
+
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+        // --- Initialize Date to Tomorrow ---
+        window.onload = function() {
+            const tomorrow = new Date();
+            tomorrow.setDate(tomorrow.getDate() + 1);
+            document.getElementById('qDate').valueAsDate = tomorrow;
+            calculateEstimate();
+        };
+    </script>
+</body>
+</html>
